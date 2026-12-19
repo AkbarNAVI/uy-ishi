@@ -1,0 +1,51 @@
+
+.container{
+    display: flex;
+    background-color: black;
+    justify-content: space-between;
+    gap: 100px;
+    text-decoration: none;
+    width: 1273px;
+    height: 70px;
+    flex-wrap: wrap;
+}
+
+.btn{
+    width: 241.8699951171875px;
+height: 30px;
+top: 20px;
+left: 790.53px;
+angle: 0 deg;
+opacity: 1;
+border-radius: 5px;
+background-color: #404864;
+justify-content: space-between;
+}
+
+
+.img{
+    width: 1189;
+    height: 399;
+    top: 600px;
+    left: 47px;
+    angle: 0 deg;
+    opacity: 1;
+
+}
+
+
+
+.div{
+    background-color: #1B1E27;
+    gap: 200px;
+}
+
+
+
+.div2{
+    display: flex;
+    gap: 50px;
+    justify-content: space-between;
+    background-color: #272C3D;
+
+}
